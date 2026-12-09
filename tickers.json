@@ -1,6 +1,6 @@
 {
-  "version": "2.0.0",
-  "updated_at": "2026-08-10",
+  "version": "2.1.0",
+  "updated_at": "2026-12-09",
   "description": "Single Source of Truth Tickers Registry for AI Hardware Analyst System",
   "tickers": {
     "us": [
@@ -77,6 +77,33 @@
         "sector_cn": "EML光芯片/CPO硅光核心激光器组件"
       },
       {
+        "symbol": "ALAB",
+        "full_symbol": "ALAB.US",
+        "name": "Astera Labs",
+        "name_cn": "Astera Labs",
+        "market": "US",
+        "sector": "PCIe 6.0 Retimer & Fabric Switch",
+        "sector_cn": "PCIe 6.0 Retimer与机柜互连交换芯片"
+      },
+      {
+        "symbol": "AMD",
+        "full_symbol": "AMD.US",
+        "name": "AMD",
+        "name_cn": "超威半导体",
+        "market": "US",
+        "sector": "GPU/AI Accelerator",
+        "sector_cn": "MI350/MI400算力芯片与数据中心GPU"
+      },
+      {
+        "symbol": "ORCL",
+        "full_symbol": "ORCL.US",
+        "name": "Oracle",
+        "name_cn": "甲骨文",
+        "market": "US",
+        "sector": "OCI Cloud & AI Compute Capex",
+        "sector_cn": "OCI算力租赁与AI超级集群Capex支出"
+      },
+      {
         "symbol": "MSFT",
         "full_symbol": "MSFT.US",
         "name": "Microsoft",
@@ -126,11 +153,20 @@
       {
         "symbol": "6515",
         "full_symbol": "6515.TW",
-        "name": "MPI / WinWay",
+        "name": "WinWay",
         "name_cn": "颖崴",
         "market": "TW",
         "sector": "Testing Socket",
         "sector_cn": "高频芯片测试Socket与探针卡"
+      },
+      {
+        "symbol": "6223",
+        "full_symbol": "6223.TWO",
+        "name": "MPI",
+        "name_cn": "旺矽",
+        "market": "TW",
+        "sector": "Probe Card & HBM4 Testing",
+        "sector_cn": "HBM4/R100高频晶圆探针卡与测试系统"
       },
       {
         "symbol": "3653",
@@ -212,6 +248,33 @@
         "market": "TW",
         "sector": "Liquid Cold Plate & Fan",
         "sector_cn": "液冷水冷板与风冷组件"
+      },
+      {
+        "symbol": "6805",
+        "full_symbol": "6805.TW",
+        "name": "Fositek",
+        "name_cn": "富世达",
+        "market": "TW",
+        "sector": "Liquid Cooling UQD & Slide Rail",
+        "sector_cn": "液冷UQD快换接头与高阶机柜滑轨"
+      },
+      {
+        "symbol": "2382",
+        "full_symbol": "2382.TW",
+        "name": "Quanta",
+        "name_cn": "广达",
+        "market": "TW",
+        "sector": "AI Server & Rack ODM",
+        "sector_cn": "AI服务器与NVL机柜核心总装ODM"
+      },
+      {
+        "symbol": "6669",
+        "full_symbol": "6669.TW",
+        "name": "Wiwynn",
+        "name_cn": "纬颖",
+        "market": "TW",
+        "sector": "CSP AI & ASIC Server ODM",
+        "sector_cn": "纯血CSP云端AI与自研ASIC服务器ODM"
       }
     ],
     "cn": [
@@ -261,22 +324,22 @@
         "sector_cn": "AI 服务器总装与机柜垂直整合"
       },
       {
-        "symbol": "002130",
-        "full_symbol": "002130.SZ",
-        "name": "WOER",
-        "name_cn": "沃尔核材",
+        "symbol": "002463",
+        "full_symbol": "002463.SZ",
+        "name": "WUS Printed Circuit",
+        "name_cn": "沪电股份",
         "market": "CN",
-        "sector": "High Speed Copper Cables & Sleeving",
-        "sector_cn": "高阶高速铜连接线材及包覆套管龙头"
+        "sector": "AI Server & Switch PCB",
+        "sector_cn": "AI服务器高阶PCB与交换机板核心"
       },
       {
-        "symbol": "002851",
-        "full_symbol": "002851.SZ",
-        "name": "Megmeet",
-        "name_cn": "麦格米特",
+        "symbol": "300570",
+        "full_symbol": "300570.SZ",
+        "name": "T&S Communications",
+        "name_cn": "太辰光",
         "market": "CN",
-        "sector": "NVL72 Power Shelf 800V DC",
-        "sector_cn": "NVL 机柜专有 800V DC 高压电源核心供应商"
+        "sector": "MT Ferrule & CPO Optical",
+        "sector_cn": "高密度MT插芯与CPO光连接核心"
       },
       {
         "symbol": "002837",
